@@ -117,5 +117,12 @@ tick();setInterval(tick,30000);
 
 })();
 </script>
+<script>
+if(!/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){
+  var m=document.querySelector('a[href^="mailto:"]');
+  m.href='https://mail.google.com/mail/?view=cm&fs=1&to='+m.getAttribute('href').slice(7);
+  m.target='_blank';m.rel='noopener';
+}
+</script>
 </body>
 </html>
